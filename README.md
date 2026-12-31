@@ -29,7 +29,7 @@ The agent picks a skill, tells you why and follows its instructions. Here it use
 
 ## Install
 
-You can just send your agent [this GitHub link](https://github.com/GabrielCFormiga/stampede) and ask it to download Stampede for you.
+You can just send your agent [this GitHub link](https://github.com/campfor/stampede) and ask it to download Stampede for you.
 
 From this checkout, run the installer with Python 3.9 or later. Replace `../my-project` with an existing project directory.
 
